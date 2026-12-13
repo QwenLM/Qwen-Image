@@ -575,6 +575,10 @@ WaveSpeed has deployed Qwen-Image on their platform from day 0, visit their [mod
 
 LiblibAI offers native support for Qwen-Image from day 0. Visit their [community](https://www.liblib.art/modelinfo/c62a103bd98a4246a2334e2d952f7b21?from=sd&versionUuid=75e0be0c93b34dd8baeec9c968013e0c) page for more details and discussions.
 
+### Phosphene (macOS / Apple Silicon MLX)
+
+[Phosphene (光幻 Phosphene)](https://github.com/mrbizarro/Phosphene) (free, MIT open-source macOS app) runs `Qwen-Image-Edit-2511` natively via Apple MLX for 100% offline multi-reference image editing (up to 3 reference images) on Apple Silicon Macs (M1–M6, 24 GB+ unified memory). Visit the [Chinese & Apple MLX guide](https://phosphene.video/zh/blog/chinese-ai-models-locally-on-a-mac/) for benchmarks and setup.
+
 ### Inference Acceleration Method: cache-dit
 
 cache-dit offers cache acceleration support for Qwen-Image with DBCache, TaylorSeer and Cache CFG. Visit their [example](https://github.com/vipshop/cache-dit/blob/main/examples/pipeline/run_qwen_image.py) for more details.
